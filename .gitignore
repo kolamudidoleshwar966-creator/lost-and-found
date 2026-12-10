@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/.model_cache/
+backend/.pytest_cache/
+**/__pycache__/
+*.pyc
+backend/lost_and_found.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
